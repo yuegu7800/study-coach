@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨学科学习导师"
+  short_description: "跟着课件学新课或分章复习，按你的作答讲解错因并用变式题检验理解"
+  default_prompt: "用 $study-coach 带我学这门课，根据我当前的目标和作答调整讲解与练习。"
